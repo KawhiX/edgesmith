@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "version": "synthetic-1",
+  "mode": "preview",
+  "account": {
+    "max_total": "0.20", "max_symbol": "0.10", "max_positions": 2,
+    "daily_loss": "0.02", "drawdown": "0.05", "max_age_seconds": 30,
+    "fee_reserve": "25.00", "halt": false
+  },
+  "instances": [
+    {"name": "alpha", "plugin": "momentum", "version": "1",
+     "max_total": "0.20", "max_symbol": "0.10", "max_positions": 2,
+     "parameters": {"min_gain":"0.03","max_gain":"0.06"}},
+    {"name": "beta", "plugin": "fixed", "version": "1",
+     "max_total": "0.10", "max_symbol": "0.10", "max_positions": 1,
+     "parameters": {"symbol":"DEMO.B"}}
+  ]
+}

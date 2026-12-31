@@ -1,0 +1,18 @@
+{
+  "schema": 1, "version": "M4-demo-1", "mode": "preview",
+  "account": {
+    "max_total": "0.20", "max_symbol": "0.10", "max_positions": 2,
+    "daily_loss": "0.02", "drawdown": "0.05", "max_age_seconds": 30,
+    "fee_reserve": "25", "halt": false
+  },
+  "instances": [{
+    "name": "overnight-demo", "plugin": "snapshot", "version": "S1",
+    "max_total": "0.20", "max_symbol": "0.10", "max_positions": 2,
+    "parameters": {
+      "pool":"DEMO.A,DEMO.B,DEMO.C,DEMO.D,DEMO.E",
+      "max_spread_bps":"20", "min_depth_lots":"3", "weight_spread":"0.60",
+      "start_before":"900", "end_before":"180", "exit_after":"1800",
+      "take_profit":"0.02", "stop_loss":"0.015", "max_daily":"2"
+    }
+  }]
+}
